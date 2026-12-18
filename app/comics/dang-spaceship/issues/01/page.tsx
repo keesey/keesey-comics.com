@@ -95,7 +95,7 @@ export default function WhereAreMyDangSpaceshipKeys() {
         <EditionsSection>
           <EditionSection title="Coming in the Future">
             <a
-              href="https://www.patreon.com/c/tmkeesey/posts?filters%5Btag%5D=dangspaceship"
+              href="https://www.patreon.com/tmkeesey/posts?filters%5Btag%5D=dangspaceship"
               rel="noopener roreferrer"
               target="_blank"
             >

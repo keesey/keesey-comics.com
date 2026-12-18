@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- release notes start -->
 
+## [3.5.0](https://github.com/keesey/keesey-comics.com/tree/v3.5.0) - 2026-12-18
+
+### Added
+
+- Link to black-and-white preview for _Paleocene #6_.
+
+### Fixed
+
+- Updated some Patreon links.
+
 ## [3.4.4](https://github.com/keesey/keesey-comics.com/tree/v3.4.4) - 2026-11-02
 
 ### Changed

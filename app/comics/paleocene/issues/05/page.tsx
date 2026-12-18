@@ -79,7 +79,7 @@ export default function Paleocene05() {
           <EditionSection title="Digital Edition">
             <DigitalEditionDefinitions />
             <a
-              href="https://www.patreon.com/posts/paleocene-5-138921098?source=storefront"
+              href="https://www.patreon.com/tmkeesey/posts/paleocene-5-138921098?source=storefront"
               rel="noopener roreferrer"
               target="_blank"
             >

@@ -11,6 +11,8 @@ import { Schema } from "@/lib/schema/Schema"
 import { PALEOCENE_06 } from "./schema"
 import { MIKE_KEESEY } from "@/app/creators/mike-keesey/schema"
 import type { Metadata } from "next"
+import { Definition, Definitions, DefinitionTerm } from "@/components/Definitions"
+import { Price } from "@/components/Price"
 
 export const metadata: Metadata = {
   ...generateCreativeWorkMetadata(PALEOCENE_06),
@@ -45,11 +47,28 @@ export default function Paleocene06() {
         <EditionsSection>
           <EditionSection title="Coming in 2027">
             <a
-              href="https://www.patreon.com/c/tmkeesey/posts?filters%5Btag%5D=paleocene6"
+              href="https://www.patreon.com/tmkeesey/posts?filters%5Btag%5D=paleocene6"
               rel="noopener roreferrer"
               target="_blank"
             >
               <CTA>Follow Progress</CTA>
+            </a>
+          </EditionSection>
+          <EditionSection title="Black-and-White Preview">
+            <Definitions className="flex-grow-1">
+              <DefinitionTerm>Unit Price</DefinitionTerm>
+              <Definition>
+                <Price amount={3} abbreviate /> (<Price amount={4.5} /> on iOS)
+              </Definition>
+              <DefinitionTerm>File Format</DefinitionTerm>
+              <Definition>PDF</Definition>
+            </Definitions>
+            <a
+              href="https://www.patreon.com/tmkeesey/posts/paleocene-6-and-178623246?source=storefront"
+              rel="noopener roreferrer"
+              target="_blank"
+            >
+              <CTA>Read It Now</CTA>
             </a>
           </EditionSection>
           <EditionSection title="Get the latest updates!">

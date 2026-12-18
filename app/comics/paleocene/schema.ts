@@ -7,7 +7,7 @@ export const PALEOCENE: ComicStory = {
   accessMode: "textOnVisual",
   creator: "https://www.keesey-comics.com/creators/mike-keesey",
   contentRating: "13+",
-  copyrightYear: [2017, 2020, 2021, 2023, 2025, 2026],
+  copyrightYear: [2017, 2020, 2021, 2023, 2025],
   description: "A comic book series about our early primate ancestors.",
   genre: "paleofiction",
   image: "https://www.keesey-comics.com/comics/paleocene/opengraph-image.png",
