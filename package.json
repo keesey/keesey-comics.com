@@ -20,7 +20,7 @@
   "description": "Website for Keesey Comics.",
   "devDependencies": {
     "@eslint/eslintrc": "^3",
-    "@storybook/nextjs": "^10.5.3",
+    "@storybook/nextjs": "^11.0.7",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^24",
     "@types/react": "^19",
@@ -33,7 +33,7 @@
     "prettier": "^3.6.2",
     "prettier-plugin-tailwindcss": "^0.6.14",
     "schema-dts": "^1.1.5",
-    "storybook": "^10.6.2",
+    "storybook": "^11.0.7",
     "tailwindcss": "^4.1.11",
     "typescript": "^5"
   },
@@ -43,6 +43,11 @@
   "license": "UNLICENSED",
   "name": "keesey-comics",
   "private": true,
+  "repository": "https://github.com/keesey/keesey-comics.com",
+  "resolutions": {
+    "**/fork-ts-checker-webpack-plugin/minimatch": "^11.0.8",
+    "**/css-select/css-what": "^8.1.0"
+  },
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -53,6 +58,5 @@
     "format:check": "prettier --check .",
     "storybook": "storybook dev -p 6006"
   },
-  "version": "3.4.4",
-  "repository": "https://github.com/keesey/keesey-comics.com"
+  "version": "3.5.0"
 }

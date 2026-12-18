@@ -17,6 +17,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Updated some Patreon links.
 
+### Security
+
+- Dependency upgrades.
+
 ## [3.4.4](https://github.com/keesey/keesey-comics.com/tree/v3.4.4) - 2026-11-02
 
 ### Changed

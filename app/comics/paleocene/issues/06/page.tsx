@@ -11,7 +11,11 @@ import { Schema } from "@/lib/schema/Schema"
 import { PALEOCENE_06 } from "./schema"
 import { MIKE_KEESEY } from "@/app/creators/mike-keesey/schema"
 import type { Metadata } from "next"
-import { Definition, Definitions, DefinitionTerm } from "@/components/Definitions"
+import {
+  Definition,
+  Definitions,
+  DefinitionTerm,
+} from "@/components/Definitions"
 import { Price } from "@/components/Price"
 
 export const metadata: Metadata = {
